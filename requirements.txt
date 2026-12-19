@@ -2,3 +2,5 @@ streamlit
 gTTS
 Pillow
 numpy
+edge-tts
+moviepy
